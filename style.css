@@ -1,0 +1,55 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to bottom, #2e7d32, #1565c0);
+  color: #fff;
+  text-align: center;
+}
+
+header {
+  padding: 20px;
+  font-size: 22px;
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 14px;
+  opacity: 0.9;
+}
+
+.card {
+  background: rgba(0, 0, 0, 0.35);
+  margin: 12px;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.mic-section {
+  margin: 30px 0;
+}
+
+#micBtn {
+  width: 130px;
+  height: 130px;
+  border-radius: 50%;
+  border: none;
+  font-size: 40px;
+  background: red;
+  color: white;
+  cursor: pointer;
+}
+
+#micBtn:active {
+  transform: scale(0.95);
+}
+
+.features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+}
+
+footer {
+  margin: 20px;
+  font-size: 12px;
+  opacity: 0.8;
+}
